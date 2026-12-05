@@ -6,7 +6,7 @@
 
 *Desarrollador de software y tenor lírico, desde Buenos Aires.*
 
-[Portfolio](https://nicolas.delauretis.com.ar) · [maestro](https://github.com/nicodelau/maestro) · [LinkedIn](https://www.linkedin.com/in/nicol%C3%A1s-de-lauretis-0b592120a/)
+[Portfolio](https://nicolas.delauretis.com.ar) · [maestro](https://maestro.delauretis.com.ar) · [LinkedIn](https://www.linkedin.com/in/nicol%C3%A1s-de-lauretis-0b592120a/)
 
 <br/>
 
@@ -28,7 +28,7 @@ A pre-alpha **Rust + Ratatui** TUI that orchestrates coding agents from a single
 
 *Recording of the TUI in `--demo` mode, with sample data and no live agents.*
 
-**[github.com/nicodelau/maestro](https://github.com/nicodelau/maestro)**
+**[maestro.delauretis.com.ar](https://maestro.delauretis.com.ar)** · **[GitHub](https://github.com/nicodelau/maestro)**
 
 ## How I build with AI
 
@@ -44,7 +44,7 @@ The longer version lives in the [IA aplicada](https://nicolas.delauretis.com.ar#
 
 | Project | What it is |
 | :--- | :--- |
-| [maestro](https://github.com/nicodelau/maestro) | Rust + Ratatui orchestrator for coding agents (pre-alpha). |
+| [maestro](https://github.com/nicodelau/maestro) | Rust + Ratatui orchestrator for coding agents (pre-alpha). · [Site](https://maestro.delauretis.com.ar) |
 | [food-roulette](https://github.com/nicodelau/food-roulette) | Smart restaurant roulette by area, with dietary filters and a points passport. · [Live](https://food-roulette-tan.vercel.app) |
 | [escapadas-ba](https://github.com/nicodelau/escapadas-ba) | Day trips and long-weekend getaways from Buenos Aires, with filters and itineraries. |
 | [dd](https://github.com/nicodelau/dd) | D&D character and campaign manager, built with Nuxt 3 and hexagonal architecture. · [Live](https://dd-tau-rosy.vercel.app) |
@@ -56,8 +56,8 @@ The longer version lives in the [IA aplicada](https://nicolas.delauretis.com.ar#
 ## Stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nicodelau&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats for nicodelau" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicodelau&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api?username=nicodelau&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats for nicodelau" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nicodelau&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=nicodelau&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
